@@ -21,9 +21,9 @@
         <p class="lede">From cool-roof acrylics to high-solids silicone — every SolaraShield system is matched to substrate, ponding risk, and Texas heat load.</p>
         <div class="grid-3">
             @foreach([
-                ['elastomeric-cool-roofs','Elastomeric Cool Roofs','High-reflectivity acrylics that cut attic heat and energy bills.','https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80'],
-                ['silicone-membrane-restoration','Silicone Membrane Restoration','Seamless silicone for ponding water and aging single-ply roofs.','https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80'],
-                ['commercial-flat-roof-coating','Commercial Flat Roof Coating','Multi-building campuses, warehouses, and retail roofs.','https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80'],
+                ['elastomeric-cool-roofs','Elastomeric Cool Roofs','High-reflectivity acrylics that cut attic heat and energy bills.','https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80'],
+                ['silicone-membrane-restoration','Silicone Membrane Restoration','Seamless silicone for ponding water and aging single-ply roofs.','https://images.unsplash.com/photo-1558036117-15d82a82b2c9?auto=format&fit=crop&w=1200&q=80'],
+                ['commercial-flat-roof-coating','Commercial Flat Roof Coating','Multi-building campuses, warehouses, and retail roofs.','https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?auto=format&fit=crop&w=1200&q=80'],
             ] as [$slug,$title,$blurb,$img])
                 <a class="service-tile" href="{{ route('services.show', $slug) }}">
                     <img src="{{ $img }}" alt="{{ $title }}">

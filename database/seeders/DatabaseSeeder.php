@@ -178,19 +178,19 @@ class DatabaseSeeder extends Seeder
             [
                 'title' => 'Cool Roof vs Tear-Off: When Coating Wins in Austin',
                 'excerpt' => 'Not every aging flat roof needs a dumpster. Here is when SolaraShield recommends reflective coating instead of tear-off.',
-                'cover' => 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=80',
+                'cover' => 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80',
                 'body' => "Austin summers punish dark membranes. If insulation is dry, seams can be reinforced, and the deck drains reasonably well, a reflective elastomeric or silicone system can restore waterproofing and cut heat gain without the cost and disruption of tear-off.\n\nSolaraShield surveys for wet insulation, soft decks, and chronic ponding before recommending coating. When cores show saturated board or structural issues, we say so — coating is not a miracle paint.",
             ],
             [
                 'title' => 'Silicone vs Acrylic: Matching Chemistry to Ponding',
                 'excerpt' => 'Acrylic loves dry slopes. Silicone thrives where water sits. Your roof geometry decides.',
-                'cover' => 'https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1400&q=80',
+                'cover' => 'https://images.unsplash.com/photo-1558036117-15d82a82b2c9?auto=format&fit=crop&w=1400&q=80',
                 'body' => "Acrylic elastomeric coatings deliver excellent reflectivity and value on well-drained decks. High-solids silicone handles ponding water that acrylic systems may not survive long-term.\n\nSolaraShield maps ponding zones during the survey and specifies chemistry accordingly — often acrylic on slopes with silicone at drains and low spots. Ask for that map with your proposal.",
             ],
             [
                 'title' => 'Mil Thickness: The Spec That Protects Your Warranty',
                 'excerpt' => 'Pretty white roofs fail when crews chase coverage instead of dry film thickness.',
-                'cover' => 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1400&q=80',
+                'cover' => 'https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?auto=format&fit=crop&w=1400&q=80',
                 'body' => "Manufacturer warranties require documented wet and dry mils. We spray or roll to published rates, check with gauges, and photograph coverage before demobilizing.\n\nSkipping mil checks is the most expensive shortcut in roof coating. Demand thickness documentation with your closeout package.",
             ],
         ];

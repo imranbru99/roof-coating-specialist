@@ -78,7 +78,7 @@
             color: #fff;
             background:
                 linear-gradient(108deg, rgba(10,22,40,.92) 0%, rgba(10,22,40,.52) 46%, rgba(10,22,40,.3) 100%),
-                url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=80') center/cover no-repeat;
+                url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=2000&q=80') center/cover no-repeat;
         }
         .hero-inner { padding: 5.5rem 0 4rem; max-width: 640px; animation: rise .8s ease both; }
         .hero h1 {

@@ -23,7 +23,7 @@ Production-ready SME platform for an Austin / Central Texas **roof coating speci
 - Tailwind-friendly public CSS (custom SolaraShield theme)
 - MySQL or SQLite
 - Spatie Laravel Permission
-- OpenAI API with Gemini fallback keys (demo FAQ mode when keys are empty)
+- AI via Laravel HTTP client (OpenAI / Gemini REST; FAQ demo when keys empty)
 
 ## Installation
 ```bash
@@ -51,13 +51,13 @@ GEMINI_API_KEY=
 ```
 
 ## Screenshots / Visual Dashboard
-![Commercial flat roof skyline](https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&q=80)
+![Commercial flat roof skyline](https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80)
 
-![Construction crew on commercial roof](https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&q=80)
+![Construction crew on commercial roof](https://images.unsplash.com/photo-1632778149955-e80f8ceca2e8?auto=format&fit=crop&w=1600&q=80)
 
-![Industrial roof systems](https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1600&q=80)
+![Industrial roof systems](https://images.unsplash.com/photo-1558036117-15d82a82b2c9?auto=format&fit=crop&w=1600&q=80)
 
-![Modern building roof architecture](https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1600&q=80)
+![Modern building roof architecture](https://images.unsplash.com/photo-1513584684374-8bab748fbf90?auto=format&fit=crop&w=1600&q=80)
 
 ## Live Demo
 Placeholder — deploy to your host and share the public URL + `/admin` demo credentials.
